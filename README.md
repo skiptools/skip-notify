@@ -207,8 +207,3 @@ broadcast in your manifest to detect token refreshes:
 ```
 
 The new token arrives in the `registration_id` extra of the broadcast intent.
-
-## License
-
-This software is licensed under the
-[Mozilla Public License 2.0](https://www.mozilla.org/MPL/).
